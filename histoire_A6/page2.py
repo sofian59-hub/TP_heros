@@ -14,7 +14,7 @@ def page2(gameState: dict) -> int:
         choix_casino: str = input("> ")
         if choix_casino == "1":
             gameState["exit_reason"] = "Argent sécurisé."
-            res = 12
+            res = 10
         elif choix_casino == "2":
             print("Vous prenez le risque de continuer.")
             res = -2

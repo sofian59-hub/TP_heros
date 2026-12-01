@@ -14,7 +14,7 @@ def page3(gameState: dict) -> int:
         choix: str = input("> ")
         if choix == "1":
             gameState["exit_reason"] = "Argent sécurisé."
-            res = 12
+            res = 10
         elif choix == "2":
             res = 2
         else:
@@ -30,7 +30,7 @@ def page3(gameState: dict) -> int:
             res = 2
         elif choix == "2":
             gameState["exit_reason"] = "Parti volontairement."
-            res = 12
+            res = 10
         else:
             print("Choix invalide.")
             res = 3                  # on reste sur cette page
@@ -44,7 +44,7 @@ def page3(gameState: dict) -> int:
             res = 2
         elif choix == "2":
             gameState["exit_reason"] = "Parti volontairement."
-            res = 12
+            res = 10
         else:
             print("Choix invalide.")
             res = 3                  # on reste sur cette page
@@ -57,7 +57,7 @@ def page3(gameState: dict) -> int:
             res = 2
         elif choix == "2":
             gameState["exit_reason"] = "Parti volontairement."
-            res = 12
+            res = 10
         else:
             print("Choix invalide.")
             res = 3                  # on reste sur cette page

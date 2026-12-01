@@ -8,7 +8,7 @@ def page11(gameState: dict) -> int:
 
     if choix == "1":
         gameState["exit_reason"] = "Argent sécurisé."
-        res = 12
+        res = 10
     elif choix == "2":
         print("Vous retournez à la salle principale.")
         res = 2

@@ -1,11 +1,12 @@
 def page12(gameState: dict) -> int:
     res: int = -2
-    print("Vous sortez du casino dans une rue encore éclairée.")
-    print(f"Deux individus suspects commencent à vous suivre. Vous avez {gameState['argent']} €. ")
+    print("Dans la rue, deux individus commencent à vous suivre.")
+    print(f"Vous avez {gameState['argent']} € visibles et {gameState['argent_cache']} € cachés.")
     print("1 - Rejoindre une rue très fréquentée")
     print("2 - Prendre une ruelle")
     print("3 - Entrer dans un commerce encore ouvert")
-    print("4 - Appeler une personne rencontrée auparavant")
+    if gameState["connait_contact"]:
+        print("4 - Appeler le contact que vous connaissez")
     choix: str = input("> ")
 
     if choix == "1":
@@ -14,13 +15,13 @@ def page12(gameState: dict) -> int:
         res = 14
     elif choix == "3":
         res = 15
-    elif choix == "4":
+    elif choix == "4" and gameState["connait_contact"]:
         if gameState["allie"]:
-            print("Votre contact répond et vous indique une adresse sûre.")
+            print("Amina répond et vous indique une adresse sûre.")
             res = 19
         else:
-            print("Vous ne connaissez personne qui puisse venir vous aider.")
-            res = 12
+            print("Votre contact vous donne rendez-vous dans un café proche.")
+            res = 32
     else:
         print("Choix invalide.")
         res = 12

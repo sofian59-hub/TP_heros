@@ -3,13 +3,15 @@ def page21(gameState: dict) -> int:
     if (
         gameState["allie"]
         and gameState["indice_parrain"]
+        and gameState["indice_famille"]
         and gameState["relation_mafia"] >= 1
+        and not gameState["a_menti_mafia"]
     ):
-        print("Vous apprenez que Amina est liée indirectement au parrain.")
-        print("Votre dette devient un accord inattendu.")
-        res = 25
+        print("Les dates de la lettre familiale correspondent à celles de la vieille photo d'Amina.")
+        print("Vous comprenez qu'un lien existe avec le parrain, sans encore savoir lequel.")
+        res = 46
     else:
-        print("Vous ne possédez pas assez d'informations pour convaincre le parrain.")
+        print("Il manque encore des preuves ou la confiance nécessaire pour convaincre le parrain.")
         res = 16
 
     return res

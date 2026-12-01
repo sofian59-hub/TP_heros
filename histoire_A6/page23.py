@@ -1,6 +1,9 @@
 def page23(gameState: dict) -> int:
     res: int = -2
-    print("Victoire alternative : la mission est accomplie.")
-    print("La mafia annule officiellement votre dette.")
-    res = 0
+    if gameState["mission_accomplie"]:
+        print("Fin service : le dossier remis permet au parrain d'annuler votre dette.")
+        res = 0
+    else:
+        print("Vous n'avez pas accompli la mission promise.")
+        res = 19
     return res

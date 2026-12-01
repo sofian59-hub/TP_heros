@@ -13,6 +13,17 @@ def menu() -> dict:
         "indice_parrain": False,
         "danger": 0,
         "exit_reason": "",
+        "a_demande_aide": False,
+        "a_paye_mafia": False,
+        "a_ete_volee": False,
+        "connait_contact": False,
+        "argent_cache": 0,
+        "a_accepte_mission": False,
+        "mission_accomplie": False,
+        "a_menti_mafia": False,
+        "indice_famille": False,
+        "negociation_reussie": False,
+        "fuite_reussie": False,
     }
     print(f"Bienvenue, {nom} ! Argent : {gameState['argent']}, Heure restante : {gameState['heure_restante']}\n")
     return gameState

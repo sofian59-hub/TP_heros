@@ -15,7 +15,7 @@ def page1(gameState: dict) -> int:
     elif choix == "2":
         print("Vous décidez de ne pas entrer dans le casino.")
         gameState["exit_reason"] = "Refus du casino."
-        res = 12
+        res = 10
     else:
         print("Choix invalide.")
         res = 1                  # on reste sur cette page

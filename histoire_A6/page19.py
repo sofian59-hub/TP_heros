@@ -6,9 +6,9 @@ def page19(gameState: dict) -> int:
     choix: str = input("> ")
 
     if choix == "1":
-        print("Vous rendez le dossier au chef. Votre dette est annulée.")
-        gameState["relation_mafia"] = gameState["relation_mafia"] + 2
-        res = 23
+        print("Le chef vous donne jusqu'à l'aube pour récupérer un dossier compromettant.")
+        gameState["a_accepte_mission"] = True
+        res = 41
     elif choix == "2":
         print("Votre refus est mal pris.")
         gameState["danger"] = gameState["danger"] + 1
