@@ -1,6 +1,7 @@
 def page28(gameState: dict) -> int:
     res: int = -2
     print("Vous n'avez plus un euro. La dette et l'heure limite n'ont pas disparu.")
+    print("Vous vérifiez une dernière fois vos poches. Elles sont trouées.")
     print("1 - Appeler un proche sans lui mentir")
     print("2 - Rentrer chercher un objet de valeur")
     print("3 - Accepter une course urgente et douteuse")

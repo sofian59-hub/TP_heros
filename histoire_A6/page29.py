@@ -1,6 +1,7 @@
 def page29(gameState: dict) -> int:
     res: int = -2
     print(f"Il vous reste {gameState['argent']} € : assez pour tenter quelque chose, pas pour rembourser.")
+    print("Votre portefeuille fait pitié.")
     print("1 - Cacher une partie de votre argent")
     if gameState["argent"] >= 250:
         print("2 - Payer un intermédiaire pour obtenir un contact")

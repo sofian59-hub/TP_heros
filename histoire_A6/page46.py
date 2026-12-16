@@ -1,6 +1,7 @@
 def page46(gameState: dict) -> int:
     res: int = -2
     print("À l'approche de l'aube, le parrain exige une dernière décision.")
+    print("Quelqu'un dit « longue nuit ». Personne ne rit, un blanc s'installe.")
     if (
         gameState["allie"]
         and gameState["indice_parrain"]

@@ -1,6 +1,7 @@
 def page16(gameState: dict) -> int:
     res: int = -2
     print("Vous êtes devant le repaire de la mafia.")
+    print("Même le bouton de la porte semble avoir signé un contrat.")
     fonds: int = gameState["argent"] + gameState["argent_cache"]
     print(f"Argent disponible : {fonds} € ({gameState['argent']} € visibles).")
     if fonds >= 3000 and not gameState["a_paye_mafia"]:

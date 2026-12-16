@@ -1,6 +1,7 @@
 def page12(gameState: dict) -> int:
     res: int = -2
     print("Dans la rue, deux individus commencent à vous suivre.")
+    print("Ils marchent en silence. C'est peu discret pour des professionnels.")
     print(f"Vous avez {gameState['argent']} € visibles et {gameState['argent_cache']} € cachés.")
     print("1 - Rejoindre une rue très fréquentée")
     print("2 - Prendre une ruelle")

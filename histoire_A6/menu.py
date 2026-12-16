@@ -24,6 +24,9 @@ def menu() -> dict:
         "indice_famille": False,
         "negociation_reussie": False,
         "fuite_reussie": False,
+        "gain_net_blackjack": 0,
+        "defaites_consecutives_blackjack": 0,
+        "pertes_blackjack": 0,
     }
     print(f"Bienvenue, {nom} ! Argent : {gameState['argent']}, Heure restante : {gameState['heure_restante']}\n")
     return gameState

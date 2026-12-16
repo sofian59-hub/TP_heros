@@ -2,10 +2,11 @@ def page2(gameState: dict) -> int:
     res: int = -2
 
     if gameState["heure_restante"] <= 0:
+        print("Même le croupier bâille : techniquement, il est trop tard.")
         gameState["exit_reason"] = "Le casino ferme."
         res = 10
     elif gameState["argent"] <= 0:
-        print("Vous n’avez plus d’argent. Vous êtes obligé de quitter le casino.")
+        print("Vous n’avez plus d'argent. Vous êtes obligé de quitter le casino.")
         gameState["exit_reason"] = "Plus d'argent."
         res = 10
     elif gameState["argent"] >= 3000:
